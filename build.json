@@ -1,0 +1,45 @@
+{
+  "version": "2.1.0",
+  "stamp": "6593a0ba",
+  "build": "20270101090249-6593a0ba",
+  "sizes": {
+    "WebGL.data.unityweb": 136051123,
+    "WebGL.framework.js.unityweb": 187693,
+    "WebGL.wasm.unityweb": 19402494
+  },
+  "loader": "WebGL.loader.js",
+  "data": "WebGL.data.unityweb",
+  "framework": "WebGL.framework.js.unityweb",
+  "code": "WebGL.wasm.unityweb",
+  "parts": {
+    "WebGL.data.unityweb": {
+      "size": 136051123,
+      "sha256": "5a621249fde866d42fe8bd45d9cce8aa609662ac8a1fe43bf1562dd5d208aefc",
+      "files": [
+        "WebGL.data.unityweb.5a621249fde8.p00",
+        "WebGL.data.unityweb.5a621249fde8.p01",
+        "WebGL.data.unityweb.5a621249fde8.p02",
+        "WebGL.data.unityweb.5a621249fde8.p03",
+        "WebGL.data.unityweb.5a621249fde8.p04",
+        "WebGL.data.unityweb.5a621249fde8.p05"
+      ]
+    },
+    "WebGL.framework.js.unityweb": {
+      "size": 187693,
+      "sha256": "0dd6529df6abfa67ef7dbf02d65483b7905301281eb1579f2396c7341a0926db",
+      "files": [
+        "WebGL.framework.js.unityweb.0dd6529df6ab.p00"
+      ]
+    },
+    "WebGL.wasm.unityweb": {
+      "size": 19402494,
+      "sha256": "41568ebf0d2fc0f31265216e1c38d5733f7578f2224f75261a28fa88212ebc3a",
+      "files": [
+        "WebGL.wasm.unityweb.41568ebf0d2f.p00"
+      ]
+    }
+  },
+  "immutable": true,
+  "partsBase": "https://msamirzayed.github.io/streetak-web/Build/",
+  "streamingBase": "https://msamirzayed.github.io/streetak-web/StreamingAssets"
+}
